@@ -108,7 +108,7 @@ The skill shot will shine one of these drop targets lit at a time, followed by a
 - Advance (all) 13ths +3
 - (all lit) Some score value (on default code on current settings, 1.3m)
 
-After the skill shot, the drops will strobe while all up through the three lights. Hitting a drop will lock in the award shown for a period of time, which will be given should the entire 3 bank drop.
+After the skill shot, the drops will cycle through the three lights. Hitting a drop will lock in the award shown until the other two targets are hit at which point the award is given.  Yellow is add one to all Thirteens.  Purple is advance the Mystery Shot to level 3.  Green is drop all the in-line drop targets to the Seance room.  You have to complete all three colors until they reset.  Colors that aren't available are indicated during the cycle by that target being white instead of yellow, purple, or green.
 
 There is a second 3-bank of drops in the upper left of the playfield that will award Keys upon completion. Keys allow you to unlock rooms, or to skip past rooms to continue building shot value. A player can only hold up to 3 keys at a time, and their current inventory is displayed at the bottom center of the screen.
 
